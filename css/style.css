@@ -1,0 +1,68 @@
+@import url("reset.css");
+@import url("base.css");
+@import url("header.css");
+
+@import url("tech.css");
+@import url("recent-articles.css");
+@import url("free-ebook.css");
+@import url("case-studies.css");
+@import url("tech-news.css");
+
+@import url("footer.css");
+@import url("adaptiveStyle.css");
+
+
+body {
+    font-family: var(--font-family-text);
+    color: var(--text-color);
+    width: 100%;
+}
+
+.site-container {
+    max-width: var(--width-main);
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+.category {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #6c5ce7;
+}
+
+.author-text {
+    font-size: 13px;
+    font-weight: 300;
+    color: #868297; 
+    margin-top: 30px;
+}
+
+.subscribe-form {
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.subscribe-form input {
+    background-color: var(--color-blue-dark);
+    border: 1px solid var(--color-button-blue);
+    width: 100%;
+    padding: 13px 20px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.subscribe-form input::placeholder {
+    color: var(--color-button-blue);
+}
+
+.subscribe-form button {
+    background-color: var(--color-button-blue);
+    color: #fff;
+    width: 100%;
+    padding: 13px 20px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}

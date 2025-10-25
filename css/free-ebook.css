@@ -1,0 +1,21 @@
+.ebook {
+    display: flex;
+    background-color: var(--color-bg-header-dark);
+    color: #5C5CFF;
+    padding: 48px; 
+    margin: 128px 110px;
+    border-radius: 5px;
+}
+
+.ebook h2 {
+    font-size: 31px;
+    line-height: 50px;
+    margin-bottom: 10px;
+    color: #fff;
+    margin-top: 30px;
+}
+
+.ebook-text {
+    width: 530px;
+}
+

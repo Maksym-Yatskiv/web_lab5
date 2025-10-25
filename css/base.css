@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --color-blue-dark: #1B1B4D;
+    --color-blue-light: #ABABFA;
+    --color-bg-header-dark: #111131;
+    --color-button-blue: #5C5CFF;
+
+    --navbar-height: 84px;
+    --logo-width: 218px;
+
+    --mobile-tech-height: 818px;
+    --mobile-tech-width: 100%;
+
+    --recent-articles-height: 476px;
+    --recent-articles-width: 100%;
+
+    --free-ebook-height: 254px;
+    --free-ebook-width: 100%;
+
+
+    --case-studies-height: 254px;
+    --free-ebook-width: 100%;
+
+    --width-menu: 340px;
+    --width-main: 1450px;
+
+
+    --font-family-text: "Inter";
+    --text-color: #413E52;
+}
+
